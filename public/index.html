@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pinterest Sandbox 投稿補助</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="environment">
+    <strong>現在の環境：SANDBOX</strong>
+    <span>本番の Pinterest データには影響しません</span>
+  </header>
+  <main>
+    <h1>Pinterest Sandbox 投稿補助</h1>
+    <section class="status-card" aria-live="polite">
+      <h2>接続状態</h2>
+      <p id="connection-status">確認中…</p>
+      <p id="token-hint" class="muted"></p>
+      <div class="actions">
+        <a class="button" id="connect-button" href="/oauth/start">Pinterest に接続</a>
+        <button id="disconnect-button" class="secondary" type="button">保存トークンを削除</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>1. ボードを選択</h2>
+      <button id="boards-button" type="button">ボード一覧を取得</button>
+      <label for="board-select">本人所有のボード</label>
+      <select id="board-select" disabled>
+        <option value="">一覧を取得してください</option>
+      </select>
+      <div id="board-details" class="muted"></div>
+    </section>
+
+    <section>
+      <h2>2. テスト Pin を確認</h2>
+      <div class="pin-layout">
+        <figure>
+          <img src="/test-pin.png" alt="Sandbox 投稿用の固定ダミー画像" width="300" height="450">
+          <figcaption>固定テスト画像（PNG）</figcaption>
+        </figure>
+        <form id="pin-form">
+          <label for="title">テスト用タイトル</label>
+          <input id="title" name="title" maxlength="100" required value="Sandbox 接続テスト">
+          <label for="description">テスト用説明文</label>
+          <textarea id="description" name="description" maxlength="500" rows="5">Pinterest API v5 の Sandbox 投稿テストです。</textarea>
+          <label for="link">テスト用リンク（任意）</label>
+          <input id="link" name="link" type="url" inputmode="url" placeholder="https://example.com/">
+          <button id="submit-button" type="submit">Sandbox へテスト Pin を投稿</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="result-card" aria-live="polite">
+      <h2>実行結果</h2>
+      <div id="result">まだ操作されていません。</div>
+    </section>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

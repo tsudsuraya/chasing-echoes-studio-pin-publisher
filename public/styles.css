@@ -1,0 +1,24 @@
+:root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #202124; background: #f5f5f5; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.environment { background: #8b0000; color: #fff; padding: 18px 24px; text-align: center; display: grid; gap: 4px; }
+.environment strong { font-size: 1.4rem; }
+main { width: min(920px, calc(100% - 32px)); margin: 24px auto 64px; }
+section { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin: 18px 0; }
+h1 { font-size: 1.8rem; }
+h2 { margin-top: 0; font-size: 1.2rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+button, .button { appearance: none; border: 0; border-radius: 6px; background: #bd081c; color: #fff; padding: 11px 16px; font: inherit; font-weight: 650; cursor: pointer; text-decoration: none; display: inline-block; }
+button.secondary { background: #555; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+label { display: block; font-weight: 650; margin: 14px 0 6px; }
+input, textarea, select { width: 100%; border: 1px solid #aaa; border-radius: 5px; padding: 10px; font: inherit; }
+.pin-layout { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 28px; align-items: start; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 10px; border: 1px solid #ddd; background: #eee; }
+figcaption, .muted { color: #666; font-size: .9rem; margin-top: 7px; }
+.success { color: #176b2c; font-weight: 650; }
+.error { color: #a40000; font-weight: 650; }
+.result-card a { overflow-wrap: anywhere; }
+@media (max-width: 650px) { .pin-layout { grid-template-columns: 1fr; } figure { max-width: 300px; } }
+
