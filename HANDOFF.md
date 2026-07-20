@@ -352,6 +352,13 @@ https://<GitHubユーザー名>.github.io/<リポジトリ名>/privacy.html
 
 つまり、**GitHubリモートを作成して公開サイトをデプロイする直前**で止まっています。
 
+### 2026-07-21 作業終了時の進捗
+
+- Pinterestアプリ作成済み
+- Trial access申請済み
+- 現在の状態：審査中
+- 承認後の次作業：Redirect URI設定、`.env`設定、OAuth疎通、Sandbox Pin作成確認
+
 ## 14. 次に行う作業
 
 1. `git status --short --branch` で公開前仕上げコミット後の作業ツリーを確認する。
