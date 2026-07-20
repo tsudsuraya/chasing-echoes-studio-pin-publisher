@@ -112,7 +112,15 @@ npm.cmd run check
 - `public-site/index.html`
 - `public-site/privacy.html`
 
-公開前に `[運営者名を入力]`、`[問い合わせ先メールアドレスを入力]`、制定日、更新日を本人が確認・差し替えてください。このフォルダーには秘密値を入れません。
+現在の公開ページには、次の確定情報を反映済みです。
+
+- アプリ名: Chasing Echoes Studio Pin Publisher
+- 運営名: Chasing Echoes Studio
+- 公開問い合わせ先: ninth.knives.and.knuckles@gmail.com
+- 制定日: 2026-07-21
+- 最終更新日: 2026-07-21
+
+公開前に上記の内容が最新かを本人が再確認してください。`public-site/` には秘密値、App ID、トークン、ローカルパスを入れません。
 
 ## 現行仕様メモ（2026-07-19確認）
 
