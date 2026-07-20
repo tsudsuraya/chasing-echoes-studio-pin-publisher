@@ -1,17 +1,75 @@
 <!doctype html>
-<html lang="ja">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pinterest 投稿補助ツール</title></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review information for Chasing Echoes Studio Pin Publisher, an internal tool for preparing and publishing approved Etsy product content.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Chasing Echoes Studio Pin Publisher</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #222; background: #f6f5f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.65; }
+    main { width: min(760px, calc(100% - 32px)); margin: 32px auto; background: #fff; border: 1px solid #ddd8d0; border-radius: 12px; padding: clamp(24px, 5vw, 48px); }
+    h1 { margin-top: 0; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    a { color: #584438; }
+    .summary { font-size: 1.08rem; }
+    .note { color: #5f5b56; }
+    .meta { border-left: 4px solid #b9a89a; padding-left: 16px; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #ddd8d0; color: #5f5b56; font-size: .9rem; }
+  </style>
+</head>
 <body>
   <main>
-    <h1>Pinterest 投稿補助ツール</h1>
-    <p>本ツールは、Etsy 商品の Pinterest 投稿作業を補助する内部ツールです。</p>
-    <p>Pinterest API を通じてボード情報と Pin 情報を利用します。投稿前に利用者がボード、画像、タイトル、説明文、リンク先を確認し、明示的に投稿操作を行います。</p>
-    <p>無断投稿や大量投稿を目的とせず、現段階では開発者本人のみが利用します。</p>
-    <p><a href="privacy.html">プライバシーポリシー</a></p>
-    <h2>お問い合わせ</h2>
-    <p>運営者名：[運営者名を入力]</p>
-    <p>連絡先：[問い合わせ先メールアドレスを入力]</p>
+    <header>
+      <h1>Chasing Echoes Studio Pin Publisher</h1>
+      <p class="summary">An internal publishing assistant operated by Chasing Echoes Studio.</p>
+      <p class="note" lang="ja">Chasing Echoes Studio が運営する内部向け投稿補助ツールです。</p>
+    </header>
+
+    <section aria-labelledby="purpose">
+      <h2 id="purpose">Purpose</h2>
+      <p>The application helps the studio prepare and publish Pins based on products that Chasing Echoes Studio has already made publicly available on Etsy. It is intended to reduce manual data entry while keeping the publishing decision with the operator.</p>
+    </section>
+
+    <section aria-labelledby="workflow">
+      <h2 id="workflow">How it works</h2>
+      <ol>
+        <li>The operator connects an authorized account through Pinterest OAuth.</li>
+        <li>The application reads the available board list so the operator can choose a destination.</li>
+        <li>The operator reviews the proposed image, title, description, destination link, and board.</li>
+        <li>A Pin is created only after the operator explicitly selects the publish action.</li>
+        <li>The resulting Pin ID and status are shown to the operator.</li>
+      </ol>
+      <p>The application is not designed for unauthorized posting, unsolicited posting, or uncontrolled bulk publishing.</p>
+    </section>
+
+    <section aria-labelledby="data-used">
+      <h2 id="data-used">Information used</h2>
+      <ul>
+        <li>Public Etsy product information belonging to Chasing Echoes Studio, such as listing titles, descriptions, listing links, and publicly displayed product images.</li>
+        <li>Pinterest board information needed to select a destination, including board names and IDs.</li>
+        <li>Pin information needed to create a Pin and report the result, including the submitted content and resulting Pin ID.</li>
+        <li>OAuth access and refresh tokens required to make authorized API requests. Tokens are treated as confidential and are not displayed on this public site.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="access">
+      <h2 id="access">Current access and testing</h2>
+      <p>The current version is for use by the Chasing Echoes Studio operator. Initial API verification is performed in the Pinterest API Sandbox, and production publishing is disabled in the Phase 1 local application.</p>
+    </section>
+
+    <section class="meta" aria-labelledby="privacy-contact">
+      <h2 id="privacy-contact">Privacy and contact</h2>
+      <p><a href="privacy.html">Read the Privacy Policy</a></p>
+      <p><strong>Operator:</strong> Chasing Echoes Studio<br>
+        <strong>Contact:</strong> ninth.knives.and.knuckles@gmail.com</p>
+    </section>
+
+    <footer>
+      <p>This static information page is intended to be served over HTTPS. It does not use JavaScript, analytics, forms, or cookies.</p>
+    </footer>
   </main>
 </body>
 </html>
-

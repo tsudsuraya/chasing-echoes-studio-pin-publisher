@@ -1,30 +1,98 @@
 <!doctype html>
-<html lang="ja">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>プライバシーポリシー（下書き）</title></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Chasing Echoes Studio Pin Publisher.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Privacy Policy | Chasing Echoes Studio Pin Publisher</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #222; background: #f6f5f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.65; }
+    main { width: min(760px, calc(100% - 32px)); margin: 32px auto; background: #fff; border: 1px solid #ddd8d0; border-radius: 12px; padding: clamp(24px, 5vw, 48px); }
+    h1 { margin-top: 0; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.2rem; }
+    a { color: #584438; }
+    .note, footer { color: #5f5b56; }
+    .dates { padding: 14px 16px; background: #f3f0ec; border-radius: 8px; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #ddd8d0; font-size: .9rem; }
+  </style>
+</head>
 <body>
   <main>
-    <h1>プライバシーポリシー（下書き）</h1>
-    <p>この文書は公開前に運営者本人が内容を確認し、プレースホルダーを差し替えるための下書きです。</p>
-    <h2>取得する情報</h2>
-    <p>本ツールは、Pinterest との連携に必要な認可情報、および利用者が入力・選択した投稿内容を取り扱います。</p>
-    <h2>Pinterest API から取得する情報</h2>
-    <p>Pinterest のボード ID、ボード名、公開状態などのボード情報と、作成した Pin の ID などの Pin 情報を取得します。</p>
-    <h2>利用目的</h2>
-    <p>ボードの選択、利用者が確認した内容による Pin の作成、処理結果の表示、連携状態の維持に利用します。</p>
-    <h2>アクセストークンの取扱い</h2>
-    <p>アクセストークンとリフレッシュトークンは秘密情報として扱い、画面へ全文表示しません。現在のローカル版ではサーバーのメモリ内セッションだけに保存し、アプリを終了すると失われます。</p>
-    <h2>第三者への提供</h2>
-    <p>本ツールが取り扱う情報を第三者へ販売しません。Pinterest API との通信には、処理に必要な情報が送信されます。</p>
-    <h2>削除方法</h2>
-    <p>「保存トークンを削除」を操作するか、ローカルアプリを終了すると、メモリ内に保存された認可情報を削除できます。</p>
-    <h2>Pinterest 連携の解除方法</h2>
-    <p>本ツールの「保存トークンを削除」を操作してください。必要に応じて Pinterest 側のアプリ連携設定も確認してください。</p>
-    <h2>お問い合わせ</h2>
-    <p>運営者名：[運営者名を入力]</p>
-    <p>連絡先：[問い合わせ先メールアドレスを入力]</p>
-    <p>制定日：[YYYY年MM月DD日を入力]</p>
-    <p>更新日：[YYYY年MM月DD日を入力]</p>
-    <p><a href="index.html">トップページへ戻る</a></p>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p><strong>Application:</strong> Chasing Echoes Studio Pin Publisher<br>
+        <strong>Operator:</strong> Chasing Echoes Studio</p>
+      <p class="note" lang="ja">本ページは、アプリが取り扱う情報と削除・連携解除の方法を説明します。</p>
+      <p class="dates"><strong>Effective date:</strong> 2026-07-21<br>
+        <strong>Last updated:</strong> 2026-07-21</p>
+    </header>
+
+    <section aria-labelledby="scope">
+      <h2 id="scope">1. Scope</h2>
+      <p>This policy describes how Chasing Echoes Studio Pin Publisher handles information while assisting the studio operator with authorized Pin publishing. The accompanying public information pages are static and do not themselves use forms, analytics, JavaScript, or cookies.</p>
+    </section>
+
+    <section aria-labelledby="information">
+      <h2 id="information">2. Information handled</h2>
+      <p>The application may handle only the information needed for its publishing workflow:</p>
+      <ul>
+        <li><strong>Public Etsy product information:</strong> listing titles, descriptions, listing URLs, and publicly displayed product images for Chasing Echoes Studio products.</li>
+        <li><strong>Pinterest board information:</strong> board names, board IDs, privacy status when available, and information used to avoid unsuitable group-board posting during Sandbox testing.</li>
+        <li><strong>Pin information:</strong> operator-approved titles, descriptions, destination links, images, selected board IDs, resulting Pin IDs, and API response status.</li>
+        <li><strong>Authorization information:</strong> OAuth access and refresh tokens and the scopes granted by the authorized account.</li>
+      </ul>
+      <p>The application does not ask for or collect a Pinterest password, two-factor authentication code, or session cookie.</p>
+    </section>
+
+    <section aria-labelledby="purpose">
+      <h2 id="purpose">3. Purpose of use</h2>
+      <p>The information is used to show available boards, prepare a proposed Pin, publish content after an explicit operator action, display the result, and maintain the authorized connection for the local session. Public Etsy information is used only as source material for the studio's own proposed Pins.</p>
+    </section>
+
+    <section aria-labelledby="tokens">
+      <h2 id="tokens">4. Access token handling</h2>
+      <p>Access and refresh tokens are treated as confidential. In the current Phase 1 local application, they are held in server memory for the local session and are not written to a permanent plain-text token file. They are not shown in full in the user interface or included in this public site. Closing the local application requires authorization again at the next start.</p>
+    </section>
+
+    <section aria-labelledby="sharing">
+      <h2 id="sharing">5. Sharing and sale</h2>
+      <p>Chasing Echoes Studio does not sell the information handled by this application. Information is transmitted to Pinterest only as needed to perform API requests authorized by the operator. The application does not add unrelated third-party advertising, analytics, or data-broker integrations.</p>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">6. Retention and deletion</h2>
+      <p>In the Phase 1 local application, authorization tokens are retained only in the running server session. The operator can remove the locally held tokens by selecting the token deletion or disconnect action, or by closing the application. The operator can manage or delete created Pins using the controls available in the authorized Pinterest account.</p>
+      <p>Requests concerning other information associated with this tool can be sent to the contact address below. The available response may depend on what information is actually held and any applicable obligations.</p>
+    </section>
+
+    <section aria-labelledby="disconnect">
+      <h2 id="disconnect">7. Disconnecting Pinterest</h2>
+      <p>The operator can disconnect the local application by using its saved-token deletion action. The operator may also review and remove the application's authorization through the connected-app or security settings made available by Pinterest. After disconnection, a new OAuth authorization is required before further API use.</p>
+    </section>
+
+    <section aria-labelledby="security">
+      <h2 id="security">8. Security</h2>
+      <p>The application is designed to limit access to authorization data and to avoid exposing tokens in browser pages, URLs, or routine logs. No method of storage or transmission can be guaranteed to eliminate every risk, so the implementation and access settings are reviewed as the tool develops.</p>
+    </section>
+
+    <section aria-labelledby="changes">
+      <h2 id="changes">9. Policy changes</h2>
+      <p>This policy may be updated when the application's features or information practices change. The updated date above will be revised before an updated policy is published.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">10. Contact</h2>
+      <p><strong>Operator:</strong> Chasing Echoes Studio<br>
+        <strong>Contact:</strong> ninth.knives.and.knuckles@gmail.com</p>
+      <p><a href="index.html">Return to the application information page</a></p>
+    </section>
+
+    <footer>
+      <p>This static policy page is intended to be served over HTTPS.</p>
+    </footer>
   </main>
 </body>
 </html>
